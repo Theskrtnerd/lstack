@@ -29,7 +29,7 @@ It asks which skills you want and which agent to install them for. If your agent
 
 ## Skills
 
-Seven skills. Four ship today and three are planned.
+Six skills. Three ship today and three are planned.
 
 | skill | status | use it when |
 |---|---|---|
@@ -39,7 +39,6 @@ Seven skills. Four ship today and three are planned.
 | [`product-design-taste`](./skills/product-design-taste/SKILL.md) | shipped | you build or review UI. Follows the product's design system and removes generated filler before a client sees it. |
 | [`test-record-loom`](./skills/test-record-loom/SKILL.md) | shipped | a feature is built and the client should see it working. Tests it in the running app, records the verified flow, and uploads to Loom. |
 | [`updates-for-today`](./skills/updates-for-today/SKILL.md) | shipped | you type `updates for TODAY`. Drafts your daily client update in your own Slack style from GitHub, Linear, Loom and Granola, and posts only after you approve. |
-| [`clear-responses`](./skills/clear-responses/SKILL.md) | shipped | you want short, scannable agent replies. A personal preference, not a default. |
 
 ## How `lyra-mode` keeps the list short
 
