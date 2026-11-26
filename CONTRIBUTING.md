@@ -4,6 +4,8 @@
 
 A skill belongs in lstack if a second engineer on a different client would use it unchanged. A skill that only makes sense in one client's codebase belongs in that client's repo.
 
+Keep the set small. A new workflow is usually a playbook file inside `lyra-mode`, not a new skill. Add a skill only when it is useful to invoke by name, apart from any playbook.
+
 ## Rules
 
 1. **No client material.** No client names, repo names, channel names, people, code, screenshots or data. Use placeholders in examples.
@@ -17,7 +19,7 @@ A skill belongs in lstack if a second engineer on a different client would use i
 1. Create `skills/<name>/SKILL.md`. The folder name is lowercase kebab-case and matches `name` in the frontmatter.
 2. Write a `description` that says what the skill does and when to use it. The agent decides whether to load the skill from this line alone.
 3. Put long reference material in `skills/<name>/references/` and link it from `SKILL.md`, so it loads only when needed.
-4. Add a row to the table in `README.md`, and remove the row from the roadmap if the skill was listed there.
+4. Add or update the skill's row in the table in `README.md`.
 5. Run `node scripts/validate.mjs`.
 6. Use the skill on real work before you open the PR, and say in the PR what you ran it on (without client details).
 
