@@ -1,0 +1,17 @@
+{
+  "name": "lyra",
+  "owner": {
+    "name": "Lyra Technologies"
+  },
+  "metadata": {
+    "description": "Internal agent plugins for Lyra engineers."
+  },
+  "plugins": [
+    {
+      "name": "lstack",
+      "source": "./",
+      "description": "Agent skills for Lyra forward-deployed engineers: get into a client codebase fast, clear the design bar, prove the work, and keep the client informed.",
+      "category": "development"
+    }
+  ]
+}
