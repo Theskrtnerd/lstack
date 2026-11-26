@@ -29,12 +29,12 @@ It asks which skills you want and which agent to install them for. If your agent
 
 ## Skills
 
-Six skills. Three ship today and three are planned.
+Six skills. Four ship today and two are planned.
 
 | skill | status | use it when |
 |---|---|---|
 | `lyra-mode` | planned | starting any non-trivial task. Reads the request, picks a playbook, and runs the other skills as the steps need them. |
-| `verify` | planned | a repo has no scripted way to prove behavior. Builds a project-local skill that launches the app, drives it like a user, and captures evidence, with a map of the app's features. Later runs use and maintain it. |
+| [`verify`](./skills/verify/SKILL.md) | shipped | a repo has no scripted way to prove behavior. Builds a project-local skill that launches the app, drives it like a user, and captures evidence, with a map of the app's features. Later runs use and maintain it. |
 | `review` | planned | a diff is ready and nobody else has read it. Tries to break the change, starting where mistakes are expensive (schema, migrations, auth, money, data deletion), and reports only findings a run proves. |
 | [`product-design-taste`](./skills/product-design-taste/SKILL.md) | shipped | you build or review UI. Follows the product's design system and removes generated filler before a client sees it. |
 | [`test-record-loom`](./skills/test-record-loom/SKILL.md) | shipped | a feature is built and the client should see it working. Tests it in the running app, records the verified flow, and uploads to Loom. |
