@@ -29,11 +29,11 @@ It asks which skills you want and which agent to install them for. If your agent
 
 ## Skills
 
-Six skills. Five ship today and one is planned.
+Six skills, all shipped.
 
 | skill | status | use it when |
 |---|---|---|
-| `lyra-mode` | planned | starting any non-trivial task. Reads the request, picks a playbook, and runs the other skills as the steps need them. |
+| [`lyra-mode`](./skills/lyra-mode/SKILL.md) | shipped | starting any non-trivial task. You invoke it by name. It reads the request, picks a playbook, and runs the other skills as the steps need them. |
 | [`verify`](./skills/verify/SKILL.md) | shipped | a repo has no scripted way to prove behavior. Builds a project-local skill that launches the app, drives it like a user, and captures evidence, with a map of the app's features. Later runs use and maintain it. |
 | [`review`](./skills/review/SKILL.md) | shipped | a diff is ready and nobody else has read it. Tries to break the change, starting where mistakes are expensive (schema, migrations, auth, money, data deletion), and reports only findings a run proves. |
 | [`product-design-taste`](./skills/product-design-taste/SKILL.md) | shipped | you build or review UI. Follows the product's design system and removes generated filler before a client sees it. |
@@ -42,7 +42,7 @@ Six skills. Five ship today and one is planned.
 
 ## How `lyra-mode` keeps the list short
 
-Playbooks and principles are files inside `lyra-mode`, not separate skills. The agent opens only the playbook the task needs, so adding a playbook does not add a skill to anyone's menu.
+Playbooks and principles live inside [`lyra-mode`](./skills/lyra-mode/), not in separate skills. The agent opens only the playbook the task needs, so adding a playbook does not add a skill to anyone's menu.
 
 ### Playbooks
 
