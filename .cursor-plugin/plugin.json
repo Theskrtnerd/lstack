@@ -2,7 +2,7 @@
 	"name": "lstack",
 	"displayName": "lstack",
 	"version": "0.1.0",
-	"description": "Agent skills for Lyra forward-deployed engineers: get into a client codebase fast, clear the design bar, prove the work, and keep the client informed.",
+	"description": "Agent skills for Lyra Forward Deployed Engineers: get into a client codebase fast, clear the design bar, prove the work, and keep the client informed.",
 	"author": {
 		"name": "Lyra Technologies"
 	},

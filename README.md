@@ -1,6 +1,6 @@
 # lstack
 
-Agent skills for Lyra forward-deployed engineers.
+Agent skills for Lyra Forward Deployed Engineers.
 
 lstack is one small set of skills for the whole job: understand a client's codebase, build and fix things with evidence, clear the design bar, show the work, and keep the client informed. It stands alone. You do not need any other skill pack installed.
 
