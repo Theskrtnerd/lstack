@@ -1,6 +1,7 @@
 {
   "name": "lstack",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Agent skills for Lyra Forward Deployed Engineers: get into a client codebase fast, clear the design bar, prove the work, and keep the client informed.",
   "author": {
     "name": "Lyra Technologies"

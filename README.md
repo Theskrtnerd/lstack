@@ -89,3 +89,7 @@ Ideas that came up and were left out to keep the set small. Each needs a second 
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md). The short version: a skill belongs here if a second engineer on a different client would use it unchanged, and a new workflow is usually a playbook inside `lyra-mode`, not a new skill.
+
+## License
+
+[MIT](./LICENSE).
