@@ -8,8 +8,6 @@ The design borrows from [pstack](https://github.com/cursor/plugins/tree/main/pst
 
 ## Install
 
-The repo is private, so you need GitHub access to it first.
-
 **Claude Code**
 
 ```
